@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\source\\repos\\ConsoleApplication20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56AD45C0-2C6E-4DBA-809F-A056E9F9A889}|ConsoleApplication20\\ConsoleApplication20.vcxproj|C:\\Users\\home\\source\\repos\\ConsoleApplication20\\ConsoleApplication20\\ConsoleApplication20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{56AD45C0-2C6E-4DBA-809F-A056E9F9A889}|ConsoleApplication20\\ConsoleApplication20.vcxproj|solutionrelative:ConsoleApplication20\\ConsoleApplication20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleApplication20.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\source\\repos\\ConsoleApplication20\\ConsoleApplication20\\ConsoleApplication20.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication20\\ConsoleApplication20.cpp",
+              "ToolTip": "C:\\Users\\home\\source\\repos\\ConsoleApplication20\\ConsoleApplication20\\ConsoleApplication20.cpp*",
+              "RelativeToolTip": "ConsoleApplication20\\ConsoleApplication20.cpp*",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAD0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T13:54:40.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\source\\repos\\lab project the new one to be submit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67C3E71F-200A-4E8C-882F-7EC7F6ACA293}|lab project the new one to be submit\\lab project the new one to be submit.vcxproj|C:\\Users\\home\\source\\repos\\lab project the new one to be submit\\lab project the new one to be submit\\lab project the new one to be submit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{67C3E71F-200A-4E8C-882F-7EC7F6ACA293}|lab project the new one to be submit\\lab project the new one to be submit.vcxproj|solutionrelative:lab project the new one to be submit\\lab project the new one to be submit.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab project the new one to be submit.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\source\\repos\\lab project the new one to be submit\\lab project the new one to be submit\\lab project the new one to be submit.cpp",
+              "RelativeDocumentMoniker": "lab project the new one to be submit\\lab project the new one to be submit.cpp",
+              "ToolTip": "C:\\Users\\home\\source\\repos\\lab project the new one to be submit\\lab project the new one to be submit\\lab project the new one to be submit.cpp",
+              "RelativeToolTip": "lab project the new one to be submit\\lab project the new one to be submit.cpp",
+              "ViewState": "AgIAAP0BAAAAAAAAAAAAABECAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-04T21:54:26.872Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\source\\repos\\ConsoleApplication23\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D46A010-76E9-452B-969F-B6C1CCC49B58}|ConsoleApplication23\\ConsoleApplication23.vcxproj|C:\\Users\\home\\source\\repos\\ConsoleApplication23\\ConsoleApplication23\\ConsoleApplication23.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D46A010-76E9-452B-969F-B6C1CCC49B58}|ConsoleApplication23\\ConsoleApplication23.vcxproj|solutionrelative:ConsoleApplication23\\ConsoleApplication23.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleApplication23.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\source\\repos\\ConsoleApplication23\\ConsoleApplication23\\ConsoleApplication23.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication23\\ConsoleApplication23.cpp",
+              "ToolTip": "C:\\Users\\home\\source\\repos\\ConsoleApplication23\\ConsoleApplication23\\ConsoleApplication23.cpp",
+              "RelativeToolTip": "ConsoleApplication23\\ConsoleApplication23.cpp",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAG4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T03:27:40.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\home\\source\\repos\\ConsoleApplication5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDF32E84-5CA4-416A-B7F1-7E5FA8D8A9C8}|ConsoleApplication5\\ConsoleApplication5.vcxproj|C:\\Users\\home\\source\\repos\\ConsoleApplication5\\ConsoleApplication5\\ConsoleApplication5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CDF32E84-5CA4-416A-B7F1-7E5FA8D8A9C8}|ConsoleApplication5\\ConsoleApplication5.vcxproj|solutionrelative:ConsoleApplication5\\ConsoleApplication5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleApplication5.cpp",
+              "DocumentMoniker": "C:\\Users\\home\\source\\repos\\ConsoleApplication5\\ConsoleApplication5\\ConsoleApplication5.cpp",
+              "RelativeDocumentMoniker": "ConsoleApplication5\\ConsoleApplication5.cpp",
+              "ToolTip": "C:\\Users\\home\\source\\repos\\ConsoleApplication5\\ConsoleApplication5\\ConsoleApplication5.cpp*",
+              "RelativeToolTip": "ConsoleApplication5\\ConsoleApplication5.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-12T04:43:15.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

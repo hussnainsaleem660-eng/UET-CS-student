@@ -1,0 +1,4 @@
+﻿  ConsoleApplication6.cpp
+C:\Users\home\source\repos\ConsoleApplication6\ConsoleApplication6\ConsoleApplication6.cpp(8,15): warning C4305: 'initializing': truncation from 'int' to 'char'
+C:\Users\home\source\repos\ConsoleApplication6\ConsoleApplication6\ConsoleApplication6.cpp(8,17): warning C4309: 'initializing': truncation of constant value
+  ConsoleApplication6.vcxproj -> C:\Users\home\source\repos\ConsoleApplication6\x64\Debug\ConsoleApplication6.exe

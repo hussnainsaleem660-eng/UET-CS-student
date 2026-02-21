@@ -1,0 +1,5 @@
+﻿  ConsoleApplication17.cpp
+C:\Users\home\source\repos\ConsoleApplication17\ConsoleApplication17\ConsoleApplication17.cpp(190,15): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\home\source\repos\ConsoleApplication17\ConsoleApplication17\ConsoleApplication17.cpp(195,15): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\home\source\repos\ConsoleApplication17\ConsoleApplication17\ConsoleApplication17.cpp(200,15): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  ConsoleApplication17.vcxproj -> C:\Users\home\source\repos\ConsoleApplication17\x64\Debug\ConsoleApplication17.exe

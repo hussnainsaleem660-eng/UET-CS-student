@@ -1,0 +1,5 @@
+﻿  ConsoleApplication13.cpp
+C:\Users\home\source\repos\ConsoleApplication13\ConsoleApplication13\ConsoleApplication13.cpp(16,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\home\source\repos\ConsoleApplication13\ConsoleApplication13\ConsoleApplication13.cpp(19,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\home\source\repos\ConsoleApplication13\ConsoleApplication13\ConsoleApplication13.cpp(20,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  ConsoleApplication13.vcxproj -> C:\Users\home\source\repos\ConsoleApplication13\x64\Debug\ConsoleApplication13.exe
